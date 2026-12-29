@@ -1,0 +1,14 @@
+interface:
+  display_name: Super Agent
+  short_description: Adaptive multi-agent AI orchestration
+  default_prompt: Use $super-agent to select, coordinate, and validate the best available
+    AI agents for my task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
